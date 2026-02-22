@@ -1,0 +1,12 @@
+# Performance: Exclude heavy directories to improve git operations speed and reduce repo size.
+# Impact: Prevents tracking thousands of files in node_modules, keeping git status fast.
+
+node_modules/
+dist/
+coverage/
+.env
+.DS_Store
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
